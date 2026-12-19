@@ -1,0 +1,1192 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dff3ff">
+
+<title>Our Anniversary | ณัฐ 💙 น้ำขิง</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ===== GLOBAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Itim', cursive;
+    background: linear-gradient(180deg,#dff3ff,#f5faff,#dcefff);
+    color: #527c9e;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    position: relative;
+    z-index: 2;
+}
+
+.section {
+    padding: 80px 20px;
+}
+
+.section h2 {
+    font-size: clamp(28px,5vw,38px);
+    margin: 15px 0;
+    color: #5084ad;
+}
+
+.section-tag {
+    display: inline-block;
+    background: #ffffffaa;
+    border: 1px solid #c5e6fa;
+    border-radius: 30px;
+    padding: 8px 20px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #76a9ca;
+}
+
+.section-description {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #88a9c1;
+}
+
+
+/* ===== BACKGROUND ===== */
+
+.background-decoration {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.cloud {
+    position: absolute;
+    font-size: 65px;
+    opacity: .55;
+    animation: cloudMove 9s ease-in-out infinite alternate;
+}
+
+.cloud-1 { top: 10%; left: 5%; }
+.cloud-2 { top: 30%; right: 5%; animation-delay: 2s; }
+.cloud-3 { top: 65%; left: 8%; animation-delay: 4s; }
+
+.star {
+    position: absolute;
+    color: #7ebde4;
+    font-size: 25px;
+    animation: twinkle 2s infinite alternate;
+}
+
+.star-1 { top: 20%; left: 25%; }
+.star-2 { top: 45%; right: 15%; animation-delay: 1s; }
+.star-3 { top: 75%; right: 25%; animation-delay: .5s; }
+
+
+/* ===== HEADER ===== */
+
+.header {
+    position: relative;
+    z-index: 2;
+    min-height: 620px;
+    padding: 110px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.small-label {
+    font-family: 'Mitr', sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #8dbbd8;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: clamp(43px,8vw,85px);
+    color: #4f91c2;
+    text-shadow: 3px 5px 0 #fff;
+    animation: fadeUp 1.2s ease;
+}
+
+.couple-name {
+    font-size: clamp(32px,6vw,50px);
+    color: #699fc4;
+    margin-top: 10px;
+}
+
+.couple-name span {
+    color: #80c7ec;
+    display: inline-block;
+    animation: heartbeat 1.5s infinite;
+}
+
+.subtitle {
+    font-size: 19px;
+    margin-top: 15px;
+    color: #85aeca;
+}
+
+.scroll-hint {
+    position: absolute;
+    bottom: 35px;
+    font-size: 15px;
+    color: #8db6d1;
+    animation: floating 2s infinite ease-in-out;
+}
+
+.scroll-hint div {
+    font-size: 30px;
+}
+
+
+/* ===== HERO ===== */
+
+.hero {
+    padding-top: 40px;
+}
+
+.main-photo {
+    position: relative;
+    width: 280px;
+    max-width: 85vw;
+    height: 340px;
+    background: white;
+    padding: 13px 13px 50px;
+    margin: 40px auto 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px #80b9dc55;
+    transform: rotate(-3deg);
+    transition: .4s;
+}
+
+.main-photo:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.main-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    position: relative;
+    z-index: 2;
+}
+
+.photo-placeholder {
+    position: absolute;
+    inset: 13px 13px 50px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #e7f5ff;
+    border-radius: 5px;
+    color: #79aaca;
+    font-size: 20px;
+}
+
+.photo-placeholder span {
+    font-size: 55px;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    font-size: 20px;
+    color: #709dbb;
+}
+
+.photo-decoration {
+    position: absolute;
+    top: -25px;
+    right: -20px;
+    font-size: 45px;
+    color: #75b9e2;
+    z-index: 3;
+    animation: heartbeat 1.5s infinite;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-top: 30px;
+    color: #518eb9;
+}
+
+.hero-text {
+    font-size: 20px;
+    line-height: 2;
+    color: #80a6c0;
+    margin-top: 15px;
+}
+
+
+/* ===== COUNTER ===== */
+
+.counter-card {
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 45px 20px;
+    background: #ffffffd9;
+    border: 2px solid white;
+    border-radius: 35px;
+    box-shadow: 0 15px 40px #8bbfe033;
+}
+
+.counter-icon {
+    font-size: 55px;
+    animation: floating 2s infinite;
+}
+
+.days-number {
+    font-family: 'Mitr', sans-serif;
+    font-size: clamp(65px,12vw,95px);
+    color: #58a4d6;
+    line-height: 1.2;
+    margin-top: 10px;
+}
+
+.days-label {
+    font-size: 15px;
+    letter-spacing: 5px;
+    color: #9abed5;
+}
+
+.time-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.time-box {
+    background: #e8f5ff;
+    border-radius: 18px;
+    padding: 15px 20px;
+    min-width: 95px;
+}
+
+.time-box span {
+    display: block;
+    font-family: 'Mitr', sans-serif;
+    font-size: 27px;
+    color: #5497c5;
+}
+
+.time-box small {
+    color: #91b3cc;
+    font-size: 14px;
+}
+
+.counter-footer {
+    margin-top: 30px;
+    color: #80a9c6;
+    font-size: 18px;
+}
+
+
+/* ===== GALLERY ===== */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 45px auto 0;
+    max-width: 1000px;
+}
+
+.photo-card {
+    width: 245px;
+    background: white;
+    padding: 13px 13px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px #83b8d544;
+    transition: transform .4s, box-shadow .4s;
+}
+
+.photo-card:nth-child(1) { transform: rotate(-4deg); }
+.photo-card:nth-child(2) { transform: rotate(3deg); }
+.photo-card:nth-child(3) { transform: rotate(-2deg); }
+
+.photo-card:hover {
+    transform: translateY(-12px) rotate(0deg) scale(1.04);
+    box-shadow: 0 15px 35px #83b8d577;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.gallery-placeholder {
+    display: none;
+    width: 100%;
+    height: 250px;
+    background: #e8f5ff;
+    border-radius: 7px;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+
+.photo-card p {
+    margin-top: 15px;
+    font-size: 19px;
+    color: #759fbd;
+}
+
+
+/* ===== LOVE LETTER ===== */
+
+.envelope {
+    max-width: 320px;
+    margin: 40px auto;
+    padding: 45px 20px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#a9ddf6,#d0edff);
+    box-shadow: 0 12px 30px #8bbfe066;
+    cursor: pointer;
+    transition: .4s;
+    overflow: hidden;
+}
+
+.envelope:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+.envelope-heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.envelope-text {
+    color: #4d85ab;
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+.envelope-hint {
+    margin-top: 10px;
+    font-family: 'Mitr', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #75a8c9;
+}
+
+.letter-content {
+    display: none;
+    max-width: 520px;
+    margin: 30px auto;
+    animation: fadeUp .8s ease;
+}
+
+.letter-content.show {
+    display: block;
+}
+
+.letter-paper {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 2px dashed #acd9f1;
+    box-shadow: 0 10px 35px #8bbfe044;
+    text-align: left;
+    line-height: 2;
+}
+
+.letter-top {
+    text-align: center;
+    color: #91bfdc;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.letter-paper h3 {
+    color: #5798c2;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.letter-paper p {
+    color: #739bb7;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.letter-sign {
+    text-align: right;
+    color: #589bc7;
+    font-size: 21px;
+    margin-top: 25px;
+}
+
+
+/* ===== PROMISE ===== */
+
+.promise-cloud {
+    font-size: 65px;
+    animation: floating 2.5s infinite;
+}
+
+.promise-section h2 {
+    font-size: 38px;
+    color: #5898c3;
+    margin: 15px;
+}
+
+.promise-section > p {
+    font-size: 19px;
+    color: #8aafc8;
+}
+
+.question-card {
+    max-width: 500px;
+    margin: 35px auto 0;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 30px;
+    box-shadow: 0 12px 35px #8bbfe044;
+}
+
+.question-heart {
+    font-size: 55px;
+}
+
+.question-card h3 {
+    color: #679cc0;
+    font-size: 24px;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.love-button {
+    border: none;
+    padding: 15px 35px;
+    background: linear-gradient(135deg,#82c6eb,#5da9d7);
+    color: white;
+    font-family: inherit;
+    font-size: 21px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #72b9e366;
+    transition: .3s;
+}
+
+.love-button:hover {
+    transform: scale(1.08);
+}
+
+#answerText {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #559bca;
+    line-height: 1.7;
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: linear-gradient(135deg,#b6def5,#d7edff);
+    padding: 55px 20px;
+    color: #5485a8;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-heart {
+    font-size: 45px;
+    animation: heartbeat 1.5s infinite;
+}
+
+footer h2 {
+    font-size: 32px;
+    margin: 10px;
+}
+
+footer p {
+    font-size: 18px;
+}
+
+.footer-date {
+    margin-top: 10px;
+    font-family: 'Mitr', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.footer-decoration {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #7ba8c5;
+}
+
+
+/* ===== MUSIC ===== */
+
+.music-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 20;
+    background: #ffffffed;
+    color: #5797c1;
+    border: 2px solid #c6e7fa;
+    border-radius: 50px;
+    padding: 12px 18px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #80b8d955;
+    transition: .3s;
+}
+
+.music-button:hover {
+    transform: translateY(-4px);
+    background: #dff2ff;
+}
+
+
+/* ===== FLOATING HEARTS ===== */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 15;
+    animation: heartFloat linear forwards;
+    opacity: .8;
+}
+
+
+/* ===== CLICK EFFECT ===== */
+
+.sparkle {
+    position: fixed;
+    color: #68b9e9;
+    font-size: 25px;
+    pointer-events: none;
+    z-index: 100;
+    animation: fadeUp .8s ease forwards;
+}
+
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% { opacity: .9; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes floating {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    25% { transform: scale(1.15); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.12); }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes cloudMove {
+    from { transform: translateX(-10px); }
+    to { transform: translateX(20px); }
+}
+
+@keyframes twinkle {
+    from {
+        opacity: .3;
+        transform: scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    .header {
+        min-height: 550px;
+        padding: 90px 15px 60px;
+    }
+
+    .header h1 {
+        font-size: 43px;
+    }
+
+    .couple-name {
+        font-size: 35px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .main-photo {
+        width: 250px;
+        height: 310px;
+    }
+
+    .time-grid {
+        gap: 8px;
+    }
+
+    .time-box {
+        min-width: 0;
+        flex: 1;
+        padding: 13px 5px;
+    }
+
+    .time-box span {
+        font-size: 23px;
+    }
+
+    .gallery {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .photo-card {
+        width: min(85%,300px);
+    }
+
+    .letter-paper {
+        padding: 30px 20px;
+    }
+
+    .letter-paper p {
+        font-size: 17px;
+    }
+
+    .promise-section h2 {
+        font-size: 31px;
+    }
+
+    .music-button {
+        right: 12px;
+        bottom: 12px;
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .cloud {
+        font-size: 45px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="background-decoration">
+    <span class="cloud cloud-1">☁️</span>
+    <span class="cloud cloud-2">☁️</span>
+    <span class="cloud cloud-3">☁️</span>
+    <span class="star star-1">✦</span>
+    <span class="star star-2">✧</span>
+    <span class="star star-3">✦</span>
+</div>
+
+<div id="heartContainer"></div>
+
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="small-label">A SPECIAL DAY FOR US</div>
+
+    <h1>Happy Anniversary 1M</h1>
+
+    <div class="couple-name">
+        NAT <span>♡</span> NAMKING
+    </div>
+
+    <p class="subtitle">
+    </p>
+
+    <div class="scroll-hint">
+        <span>เลื่อนลงไปดูความทรงจำของเรากัน</span>
+        <div>↓</div>
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero section">
+
+    <div class="section-tag">OUR LITTLE WORLD ☁️</div>
+
+    <div class="main-photo">
+
+        <div class="photo-decoration">♡</div>
+
+        <img src="Photo2.jpg"
+             alt="รูปของณัฐและน้ำขิง"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+
+        <div class="photo-placeholder">
+            <span>📷</span>
+            <p>ใส่รูปคู่ของเราตรงนี้</p>
+        </div>
+
+        <div class="photo-caption">
+            My favorite person 💙
+        </div>
+
+    </div>
+
+    <h2>You're My Happiness</h2>
+
+    <p class="hero-text">
+        ดีใจนะที่เราได้มาเจอกัน<br>
+        ขอบคุณที่ทำให้ทุกวันเป็นวันที่พิเศษ ♡
+    </p>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section section">
+
+    <div class="section-tag">OUR MEMORIES 📸</div>
+
+    <h2>ความทรงจำของเรา</h2>
+
+    <p class="section-description">
+        รูปภาพเล็ก ๆ ที่มีความหมายมากมาย
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="Photo1.jpg"
+                 alt="ความทรงจำที่ 1"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder">📷</div>
+        </div>
+
+        <div class="photo-card">
+            <img src="Photo3.jpg"
+                 alt="ความทรงจำที่ 2"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder">📷</div>
+        </div>
+
+        <div class="photo-card">
+            <img src="Photo4.jpg"
+                 alt="ความทรงจำที่ 3"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="gallery-placeholder">📷</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LETTER -->
+<section class="letter-section section">
+
+    <div class="section-tag">A LETTER FOR YOU 💌</div>
+
+    <p class="section-description">
+        มีจดหมายเล็ก ๆ ซ่อนอยู่ตรงนี้นะ
+    </p>
+
+    <div class="envelope" id="envelope" onclick="openLetter()">
+
+        <div class="envelope-heart">💙</div>
+
+        <div class="envelope-text">กดเพื่อเปิดจดหมาย</div>
+
+        <div class="envelope-hint">FROM NAT TO NAMKING</div>
+
+    </div>
+
+    <div class="letter-content" id="letterContent">
+
+        <div class="letter-paper">
+
+            <div class="letter-top">To My Favorite Person ♡</div>
+
+            <h3>ถึง น้ำขิง 💙</h3>
+
+            <p>
+                ขอบคุณที่เข้ามาเป็นความสุขในชีวิตนะ
+                อยากมีเธออยู่ด้วยกันไปนาน ๆ
+            </p>
+
+            <p>
+                ขอบคุณสำหรับทุกช่วงเวลาที่ผ่านมา
+                ทั้งเสียงหัวเราะ รอยยิ้ม และความทรงจำดี ๆ
+                ทุกอย่างมีความหมายกับเค้ามากเลย
+            </p>
+
+            <p>
+                ขอให้เราคอยดูแลและเข้าใจกันแบบนี้ไปเรื่อย ๆ
+                ไม่ว่าจะผ่านไปกี่วัน กี่เดือน หรือกี่ปี
+                ก็ขอให้เรายังเป็นรอยยิ้มให้กันเสมอนะ
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROMISE -->
+<section class="promise-section section">
+
+    <div class="promise-cloud">☁️</div>
+
+    <h2>One More Thing...</h2>
+
+    <div class="question-card">
+
+        <div class="question-heart">💙</div>
+
+        <h3>จะอยู่สร้างความทรงจำดี ๆไปนาน ๆ ไหม?</h3>
+
+        <button class="love-button" onclick="answerLove()">
+            👉จัดไปค้าบ👈
+        </button>
+
+        <div id="answerText"></div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-heart">♡</div>
+
+    <h2>NAT ♡ NAMKING</h2>
+
+    <p>Our story is my favorite story.</p>
+
+    <p class="footer-date">Since 20.11.2026</p>
+
+    <div class="footer-decoration">
+        Made with love and happiness ☁️💙
+    </div>
+
+</footer>
+
+
+<script>
+/* ===== ANNIVERSARY DATE ===== */
+
+// วันที่เริ่มคบกัน 20 พฤศจิกายน 2025
+const startDate = new Date(2025, 10, 20, 0, 0, 0);
+
+
+/* ===== LOVE COUNTER ===== */
+
+function updateCounter() {
+
+    const now = new Date();
+
+    const difference = now.getTime() - startDate.getTime();
+
+    if (difference < 0) {
+        document.getElementById("days").textContent = "0";
+        return;
+    }
+
+    const totalSeconds = Math.floor(difference / 1000);
+
+    const days = Math.floor(totalSeconds / 86400);
+
+    const hours = Math.floor((totalSeconds % 86400) / 3600);
+
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+
+    const seconds = totalSeconds % 60;
+
+    document.getElementById("days").textContent = days;
+
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+updateCounter();
+
+setInterval(updateCounter, 1000);
+
+
+/* ===== FLOATING HEARTS ===== */
+
+const heartContainer = document.getElementById("heartContainer");
+
+const heartList = ["💙", "🤍", "🩵", "💕", "♡", "✨"];
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.textContent =
+        heartList[Math.floor(Math.random() * heartList.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    const duration = 5 + Math.random() * 5;
+
+    heart.style.animationDuration = duration + "s";
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(() => heart.remove(), duration * 1000);
+}
+
+setInterval(createHeart, 900);
+
+
+/* ===== OPEN LETTER ===== */
+
+function openLetter() {
+
+    const letter = document.getElementById("letterContent");
+
+    const envelope = document.getElementById("envelope");
+
+    letter.classList.toggle("show");
+
+    if (letter.classList.contains("show")) {
+
+        envelope.querySelector(".envelope-text").textContent =
+            "จดหมายเปิดแล้ว 💙";
+
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+        createHeartBurst(12);
+
+    } else {
+
+        envelope.querySelector(".envelope-text").textContent =
+            "กดเพื่อเปิดจดหมาย";
+
+    }
+}
+
+
+/* ===== LOVE BUTTON ===== */
+
+function answerLove() {
+
+    const answer = document.getElementById("answerText");
+
+    answer.innerHTML =
+        "เย้! 💙<br>" +
+        "ณัฐ ♡ น้ำขิง<br>" +
+        "ขอให้เรามีความสุขด้วยกันไปนาน ๆ นะ";
+
+    createHeartBurst(25);
+
+}
+
+
+/* ===== HEART BURST ===== */
+
+function createHeartBurst(amount) {
+
+    for (let i = 0; i < amount; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.classList.add("heart");
+
+        heart.textContent =
+            heartList[Math.floor(Math.random() * heartList.length)];
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.fontSize =
+            (20 + Math.random() * 20) + "px";
+
+        heart.style.animationDuration =
+            (3 + Math.random() * 3) + "s";
+
+        heartContainer.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 7000);
+
+    }
+
+}
+
+
+/* ===== BACKGROUND MUSIC ===== */
+
+const music = document.getElementById("backgroundMusic");
+
+const musicIcon = document.getElementById("musicIcon");
+
+const musicLabel = document.getElementById("musicLabel");
+
+let isPlaying = false;
+
+async function toggleMusic() {
+
+    if (!isPlaying) {
+
+        try {
+
+            await music.play();
+
+            isPlaying = true;
+
+            musicIcon.textContent = "🎶";
+
+            musicLabel.textContent = "ปิดเพลง";
+
+        } catch (error) {
+
+            musicLabel.textContent = "ไม่สามารถเล่นเพลงได้";
+
+            console.error("Music error:", error);
+
+        }
+
+    } else {
+
+        music.pause();
+
+        isPlaying = false;
+
+        musicIcon.textContent = "🎵";
+
+        musicLabel.textContent = "เปิดเพลงของเรา";
+
+    }
+
+}
+
+music.addEventListener("pause", () => {
+
+    isPlaying = false;
+
+    musicIcon.textContent = "🎵";
+
+    musicLabel.textContent = "เปิดเพลงของเรา";
+
+});
+
+music.addEventListener("play", () => {
+
+    isPlaying = true;
+
+    musicIcon.textContent = "🎶";
+
+    musicLabel.textContent = "ปิดเพลง";
+
+});
+
+
+/* ===== CLICK EFFECT ===== */
+
+document.addEventListener("click", (event) => {
+
+    if (event.target.closest(".music-button")) return;
+
+    const sparkle = document.createElement("div");
+
+    sparkle.textContent = "✦";
+
+    sparkle.classList.add("sparkle");
+
+    sparkle.style.left = event.clientX + "px";
+
+    sparkle.style.top = event.clientY + "px";
+
+    document.body.appendChild(sparkle);
+
+    setTimeout(() => sparkle.remove(), 800);
+
+});
+
+</script>
+
+</body>
+</html>
